@@ -2,3 +2,7 @@ renderer.exe
 renderer.pdb
 *.obj
 __pycache__/
+
+.netlify/
+dist/
+node_modules/
