@@ -1,0 +1,4 @@
+renderer.exe
+renderer.pdb
+*.obj
+__pycache__/
